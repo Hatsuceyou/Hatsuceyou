@@ -28,7 +28,7 @@ SNS<br>
 [X-Sub](https://x.com/82cechan) 壁打ち フォローOK<br>
 [X-Activity](https://x.com/kenyamasugar) 絵と歌ここですが不定期更新<br>
 [WaveBox](https://wavebox.me/wave/931u8xqxdnyxv4v6/) なんでも入れていいです<br>
-[Bluesky](https://bsky.app/profile/hatsuce.bsky.social) 慣れ合いしかない　お気軽に<br>
+[Bluesky](https://bsky.app/profile/hatsuce.bsky.social) 馴れ合いしかない お気軽に<br>
 [Discord](https://discord.com/users/346998911455592460) 急ぎで連絡取りたい方は直でください<br>
 [Discord Server](https://discord.gg/m8a878raDj) 物は試しで入ってみよう(知り合いじゃなくても大丈夫ですが審査あり)<br>
 <br>
