@@ -25,7 +25,8 @@ Freestyle∞YumeShip<br>
 
 SNS<br>
 [X-Main](https://x.com/Hatsuce) 交流などはこちらで<br>
-[X-Sub](https://x.com/82cechan) 壁打ち フォローOK<br>
+[X-Sub](https://x.com/82cechan) 壁打ち フォローOK<br> ←今消えてる
+[X-Private](https://x.com/2D_Conservative) ←今消えてる
 [X-Activity](https://x.com/kenyamasugar) 絵と歌ここですが不定期更新<br>
 [WaveBox](https://wavebox.me/wave/931u8xqxdnyxv4v6/) なんでも入れていいです<br>
 [Bluesky](https://bsky.app/profile/hatsuce.bsky.social) 馴れ合いしかない お気軽に<br>
